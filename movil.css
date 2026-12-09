@@ -1,0 +1,276 @@
+﻿@media (max-width: 430px) {
+  @import url("https://fonts.googleapis.com/css2?family=Hibur+Mono&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+  :root {
+    --header: #dbd9d9;
+    --fondo-botones: #008cba;
+    --texto: #6b6b6b;
+    --botones: white;
+    --fonod-negro: #333333;
+    --fondo-acordeon: #f8f9fa;
+    --icono-acor: #f04124;
+    --titulos: "Montserrat", sans-serif;
+    --parrafos: "Hibur Mono", monospace;
+  }
+  /*header*/
+  .header {
+    position: relative;
+    padding: 0 12px;
+  }
+
+  .logo img {
+    width: 45px;
+  }
+
+  .titulo-logo h1 {
+    font-size: 20px;
+  }
+
+  .menu-san {
+    display: block;
+    font-size: 25px;
+    cursor: pointer;
+  }
+
+  /* Con position absolute el menú aparece debajo del encabezado. */
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    padding: 12px;
+    background-color: var(--header);
+  }
+
+  .menu ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0;
+    font-size: 16px;
+  }
+
+  /*EMPEZAMOS HERO*/
+  .hero {
+    height: auto;
+    min-height: 500px;
+    margin-bottom: 35px;
+  }
+
+  .hero-contenido {
+    min-height: 500px;
+    padding: 20px 15px;
+  }
+
+  /* En móvil el cuadro de texto usa todo el ancho disponible. */
+  .hero-texto {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 20px;
+    font-size: 17px;
+    line-height: 1.4;
+  }
+
+  .hero-texto h1 {
+    font-size: 30px;
+    line-height: 1.1;
+  }
+
+  .hero a {
+    display: inline-block;
+    margin: 3px 4px 3px 0;
+    padding: 8px 10px;
+  }
+
+  /*Empezamos la segunda parte*/
+  .why,
+  .cuadroblanco {
+    flex-direction: column;
+  }
+  .cuadroblanco p {
+    color: black;
+  }
+
+  .cuadroazul,
+  .cuadroazul:hover,
+  .cuadroblanco,
+  .cerditos {
+    width: 100%;
+  }
+
+  .cuadroazul p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  /*EMPIEZA FANCYBOX*/
+  /* Grid acomoda las fotos en dos columnas en la pantalla móvil. */
+  .contenedor_fotos {
+    display: grid;
+    /* CREA DOS COLUMNAS IGUALES  */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 0;
+  }
+
+  .contenedor_fotos a,
+  .contenedor_fotos figure {
+    min-width: 0;
+    margin: 0;
+  }
+
+  .contenedor_fotos img {
+    display: block;
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+  }
+
+  /*EMPIEZA TERCERA PARTE*/
+  .numeros {
+    padding: 30px 15px;
+    background-attachment: scroll;
+  }
+
+  .parte3 {
+    display: grid;
+    /* DISTRIBUYE EL CONTENIDO EN DOS COLUMNAS IGUALES QUE PUEDEN ENCOGERSE. */
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* MISMO ANCHO */
+    gap: 20px 8px;
+    padding: 10px 0;
+  }
+
+  .parte3 h2 {
+    font-size: 38px;
+  }
+
+  .parte3 p {
+    font-size: 14px;
+  }
+
+  /*EMPIEZA EL ACORDEON*/
+  /* Una sola columna evita que las dos listas queden apretadas. */
+  .acordeon {
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 15px;
+  }
+
+  .acordeon section {
+    width: 100%;
+    padding: 0;
+  }
+
+  .acordeon_titulo {
+    padding: 12px 8px;
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .acordeon_titulo h3 {
+    min-width: 0;
+    font-size: 14px;
+    line-height: 1.3;
+  }
+  .acordeon p {
+    color: black;
+  }
+
+  .icono2 {
+    flex: 0 0 auto;
+    font-size: 22px;
+  }
+
+  /*AQUI EMPIEZA CARRUSEL*/
+  #carousel {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  #slide-container {
+    display: grid;
+    /* COLOCA LOS SLIDES UNO JUNTO A OTRO EN UNA FILA HORIZONTAL. */
+    grid-auto-flow: column;
+    /* ASIGNA A CADA COLUMNA EL 100% DEL ANCHO DEL CONTENEDOR. */
+    grid-auto-columns: 100%;
+    align-items: stretch;
+  }
+
+  .slide {
+    min-width: 0;
+    width: 100%;
+    padding: 18px;
+  }
+
+  .slide h3 {
+    margin: 18px 8px 10px;
+    font-size: 18px;
+  }
+
+  .slide p {
+    margin: 0 8px 18px;
+    font-size: 14px;
+  }
+
+  /*AQUI EMPIEZA EL SLIDE DE FOTOS*/
+  .callbacks_container img {
+    height: 250px;
+    object-fit: cover;
+  }
+
+  .caption {
+    max-width: 85%;
+    padding: 10px;
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  /*AQUI EMPIEZA MODAL*/
+  .modal-titulo {
+    padding: 25px 15px;
+  }
+
+  .modal-titulo h2 {
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
+  /*VIDEO*/
+  /* El video ocupa el ancho del teléfono y mantiene formato 16:9. */
+  .video-solar iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  /*FOOTER*/
+  /* Flex en columna apila los bloques del footer. */
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px;
+  }
+
+  .footer > .ancho {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+
+  .footer h1 {
+    font-size: 20px;
+  }
+
+  .footer h2 {
+    font-size: 15px;
+  }
+
+  .icono4 {
+    display: flex;
+    gap: 18px;
+  }
+}
