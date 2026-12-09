@@ -130,7 +130,7 @@ header {
   width: 400px;
   height: 500px;
   padding: 20px 30px;
-  color: var(--botones);
+  color: white;
   background: #21212183;
   background: linear-gradient(
     90deg,
@@ -141,6 +141,10 @@ header {
   font-size: 25px;
   line-height: 30px;
 }
+.hero-texto p {
+  color: white;
+}
+
 .hero a {
   text-decoration: none;
   color: white;
