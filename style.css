@@ -242,7 +242,7 @@ header {
 }
 .parte3 h2,
 p {
-  color: black;
+  color: white;
 }
 .parte3 h2 {
   font-size: 80px;
@@ -254,7 +254,7 @@ p {
   background-color: #222; /* respaldo si la imagen no carga todo esto para el pallax*/
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-    url("img/panel.png");
+    url("img/panel.webp");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
